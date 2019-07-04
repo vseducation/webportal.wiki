@@ -1,0 +1,4 @@
+Currently working on the Facebook Authentication method for the web portal. This will allow current Facebook users to sign on the site using their Facebook credentials and any new Facebook users to go through the sign up process though Facebook and then will be redirected back to our site to Authenticate. We have however ran into the following issues.
+
+DOCUMENTATION
+The documentation on the process of setting this up is being following on the Microsoft Doc site. The problem we encountered is that the documentation has not been updated for the changes in Facebook's current API. This is because it was written for Visual Studio 2013 Express edition. There is also an issue with changes in the NuGet packages and how these commands are implemented. We have imper vised with the current command set being used and are currently testing the features to make sure they are working to specification.
